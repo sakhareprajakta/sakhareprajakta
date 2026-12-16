@@ -1,5 +1,5 @@
 # 💫 About Me:
-Web Developer with 2+ years of experience building responsive, production-grade applications with React.js, Redux Toolkit, and modern JavaScript (ES6+), backed is integrated in Node.js/Express.js. Delivered REST APIs, JWT/RBAC-secured authentication flows, UI/UX-focused dashboards, with deployments across Vercel, AWS, and VPS environments. Experienced in relational (MySQL) and NoSQL (MongoDB) database design, performance optimization (caching, code splitting, image optimization), and cross-functional collaboration. Actively integrates AI-assisted development tools into daily workflows to delivery and improve code quality.
+Software Developer with 2+ years of experience building responsive, production-grade applications with React.js, Redux Toolkit, and modern JavaScript (ES6+), backed is integrated in Node.js/Express.js. Delivered REST APIs, JWT/RBAC-secured authentication flows, UI/UX-focused dashboards, with deployments across Vercel, AWS, and VPS environments. Experienced in relational (MySQL) and NoSQL (MongoDB) database design, performance optimization (caching, code splitting, image optimization), and cross-functional collaboration. Actively integrates AI-assisted development tools into daily workflows to delivery and improve code quality.
 
 
 ## 🌐 Socials:
